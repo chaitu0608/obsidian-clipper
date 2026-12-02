@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) · License: MIT
+
 Obsidian Web Clipper helps you highlight and capture the web in your favorite browser. Anything you save is stored as durable Markdown files that you can read offline, and preserve for the long term.
 
 - **[Download Web Clipper](https://obsidian.md/clipper)**
